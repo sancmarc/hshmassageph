@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH="$HOME/deployment-test/wp-content/themes/"
+    - /bin/mkdir -p "$DEPLOYPATH"
+    - /bin/cp -R wp-content/themes/hsh-massage "$DEPLOYPATH"
