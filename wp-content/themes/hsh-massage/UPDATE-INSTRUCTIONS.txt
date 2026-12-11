@@ -1,0 +1,52 @@
+HSH Massage 4.0.1 — Full Block Theme / Site Editor
+
+INSTALL
+1. Back up the database and theme. Requires WordPress 6.6+ and PHP 8.0+.
+2. Appearance > Themes > Add New > Upload Theme: upload this ZIP and replace the installed hsh-massage theme. Keep its folder name.
+3. Clear caches.
+
+PAGE CONTENT
+4. Tools > HSH Native Pages > Create native Gutenberg drafts. If you created them previously, this keeps their content and assigns the Landing template.
+5. Open Home — Native Blocks. Expand Groups in List View to select headings, text, images, buttons, lists, review quotes and FAQ Details blocks.
+6. These drafts start from the supplied theme content. Copy later changes from your live pages before publishing.
+7. Review and publish EN, KO and ZH drafts, then Tools > HSH Native Pages > Use published native pages for language links.
+8. Settings > Reading > A static page > Home — Native Blocks. Select the Blog page as Posts page if configured. Tools > HSH Blog Setup remains available.
+
+HEADER, NAVIGATION AND FOOTER
+9. Appearance > Editor > Patterns > Template parts > Header (some versions label the panel differently). You can also open a template and select Header in List View.
+10. Select Site Logo to upload/select the logo. The logo.png asset is included in this ZIP. Your existing custom logo should be reused when configured.
+11. Select the Navigation block. Add links with +, rename/change URLs in each Navigation Link, reorder links, or remove them using List View or block options. Mobile navigation uses WordPress's native responsive menu.
+12. Business name and booking button are ordinary Paragraph and Button blocks. Change or remove them as needed.
+13. Edit Footer the same way. Save all selected template-part/navigation changes.
+14. Review language-link URLs after publishing. Initial links are generated from published language pages; saved navigation becomes content you manage manually. If you later change page URLs, update navigation links in the Site Editor.
+
+TEMPLATES AND DESIGN
+Appearance > Editor > Templates: edit the homepage layout, default Page, Landing Page, Blog/Home, Single Post, Archives, Search and 404 layouts. The Query block controls blog listings; posts themselves are edited in Posts.
+Appearance > Editor > Styles: manage global styles. Existing CSS keeps the supplied design; some detailed layouts still use theme CSS classes, so changing those advanced rules requires CSS.
+The homepage/Landing template uses Post Content with no extra title: the page itself provides one business-name H1. Default pages and posts use their own title as H1. Keep a sensible H2/H3/H4 section structure.
+
+IMPORTANT
+Updating the theme does not automatically convert old Custom HTML page content. Select and edit Home — Native Blocks. Existing pages, visual drafts and posts are kept.
+If WordPress already has a saved custom template or template part with the same name, it can override the theme files. Back up any edits before resetting such a template to the theme version in the Site Editor.
+Check links, mobile menu, logo, languages, blog, contact buttons and layout before launch. Treatment prices, business claims and review excerpts are copied from the supplied source and should be reviewed.
+
+4.0.1 FIX
+On a landing page containing the destination section, shared header section links now stay on that page, including Korean and Chinese. Blog pages keep their homepage section links. Clear cached JavaScript after updating. The obsolete HSH Starter Pages and HSH Visual Pages menu entries are hidden.
+If a language page shows an extra page title above the hero, edit that page and select the HSH Landing Page template in the page settings, then save. This template has no extra Post Title block.
+
+4.0.2 FIX
+The supplied English header menu labels and booking button display Korean or Chinese on pages marked with the corresponding _hsh_lang metadata. Custom header wording remains as edited; only the standard English labels are translated. Header labels are still English while editing the shared template. Brand name and language-switch names stay unchanged.
+
+4.1.0 CONTACTS AND FAVICON
+Floating buttons appear at bottom-right: WhatsApp, Facebook and tap-to-call 0928 949 3590. The phone number is displayed when the phone button receives hover or keyboard focus.
+Edit or remove these in Appearance > Editor > Patterns > Template parts > Floating contact buttons. Select each Social Icon to change its URL; select the phone Button to change its displayed number and tel: link separately. Save.
+Existing saved templates receive a footer fallback for these contacts. To remove them everywhere, empty and save the Floating contact buttons template part.
+The theme supplies a logo-based favicon whenever WordPress has no Site Icon configured. To replace it, use Settings > General > Site Icon and upload assets/site-icon.png (512 x 512) or another square image. Existing Site Icons are respected. Clear caches and reopen the browser tab after updating.
+
+4.1.1 CONTACT SECTION
+The booking/contact section now also contains WhatsApp and Facebook icons and a phone-number button. Existing saved native pages receive the shared contact part when displayed; you do not need to recreate them. New drafts include the template part directly in their block structure.
+Edit the shared links through Appearance > Editor > Patterns > Template parts > Contact section links. Existing page editor content may not show the automatically appended part; edit it from the Site Editor. The same part is used by all three languages.
+
+4.1.2 REMOVE DUPLICATE NUMBER / EDITOR CONTACT ICONS
+Upload and replace the theme. Tools > HSH Native Pages > Update existing pages with editable contact icons. This saves native WhatsApp and Facebook social blocks inside each registered native Booking section and removes the lower duplicated phone-number button. Existing number above and Call to book remain. Your page content edits are preserved; concurrent edits cause the update to stop rather than overwrite them. Back up before running; WordPress page revisions remain available.
+After updating, refresh the page editor and expand Booking in List View to edit its Social Icons. No need to create new drafts. New drafts already contain the icons directly.

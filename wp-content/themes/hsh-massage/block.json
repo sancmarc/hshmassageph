@@ -1,0 +1,22 @@
+{
+  "apiVersion": 3,
+  "name": "hsh/section",
+  "title": "HSH visual section",
+  "category": "design",
+  "icon": "layout",
+  "description": "Visual editing for the Home Sweet Home layout.",
+  "attributes": {
+    "tree": {
+      "type": "object",
+      "default": {}
+    },
+    "label": {
+      "type": "string",
+      "default": "Section"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "hsh-visual-editor"
+}

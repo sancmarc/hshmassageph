@@ -1,0 +1,8 @@
+/* Mobile booking CTA: intentionally separate from existing theme design. */
+.hsh-mobile-booking{display:none}
+@media(max-width:767px){
+ body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+ .hsh-mobile-booking{display:block;position:fixed;inset:auto 0 0;z-index:9990;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(32,22,17,.97);box-shadow:0 -3px 15px rgba(0,0,0,.18)}
+ .hsh-mobile-booking a{display:block;text-align:center;background:#d7b471;color:#201611;border-radius:10px;padding:12px 14px;font-weight:700;text-decoration:none;min-height:44px}
+ .hsh-mobile-booking a:focus-visible{outline:3px solid white;outline-offset:3px}
+}

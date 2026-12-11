@@ -1,0 +1,106 @@
+{
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "brown",
+          "name": "Dark brown",
+          "color": "#201611"
+        },
+        {
+          "slug": "gold",
+          "name": "Gold",
+          "color": "#d7b471"
+        },
+        {
+          "slug": "cream",
+          "name": "Cream",
+          "color": "#f5efe4"
+        },
+        {
+          "slug": "deep",
+          "name": "Deep brown",
+          "color": "#201611"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1180px",
+      "wideSize": "1440px"
+    },
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Arial, sans-serif",
+          "name": "Arial",
+          "slug": "body"
+        },
+        {
+          "fontFamily": "Georgia, serif",
+          "name": "Georgia",
+          "slug": "heading"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#201611",
+      "text": "#f7f1e8"
+    },
+    "typography": {
+      "fontFamily": "Arial, sans-serif",
+      "lineHeight": "1.7"
+    },
+    "spacing": {
+      "blockGap": "0px"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "#d7b471"
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontFamily": "Georgia, serif",
+          "fontWeight": "400"
+        }
+      }
+    }
+  },
+  "customTemplates": [
+    {
+      "name": "landing",
+      "title": "HSH Landing Page (content with its own H1)",
+      "postTypes": [
+        "page"
+      ]
+    }
+  ],
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    },
+    {
+      "name": "contact-buttons",
+      "title": "Floating contact buttons",
+      "area": "uncategorized"
+    },
+    {
+      "name": "contact-section",
+      "title": "Contact section links",
+      "area": "uncategorized"
+    }
+  ]
+}

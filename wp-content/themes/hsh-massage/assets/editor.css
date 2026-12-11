@@ -1,0 +1,24 @@
+.editor-styles-wrapper{background:#201611;color:#f5efe4;padding:0!important}.editor-styles-wrapper .wp-block{max-width:none}.editor-styles-wrapper .wp-block-hsh-section{margin:0!important}.hsh-editor-label{font:12px Arial,sans-serif;color:#d7b471;background:#2d1f18;padding:6px 12px;border-bottom:1px solid #d7b47140}.wp-block-hsh-section .block-editor-rich-text__editable:focus{outline:1px dashed #d7b471}.wp-block-hsh-section details{display:block}.wp-block-hsh-section details>p{display:block!important}.wp-block-hsh-section .review-track{overflow-x:auto}.wp-block-hsh-section .hsh-image-edit{position:relative}.wp-block-hsh-section .hsh-image-edit button{position:absolute;z-index:20;top:10px;right:10px;background:#d7b471;color:#201611}.editor-styles-wrapper .reveal{opacity:1;transform:none}.editor-styles-wrapper .hero-title{font-family:Georgia,serif}.wp-block-hsh-section a{cursor:pointer}.wp-block-hsh-section .hsh-image-edit button{pointer-events:auto}
+
+.wp-block-hsh-section .hero-visual .hsh-image-edit{position:absolute;inset:0;width:100%;height:100%}.wp-block-hsh-section .hero-visual .hsh-image-edit img{width:100%;height:100%;object-fit:cover}
+
+.editor-styles-wrapper .wp-block-group{margin-block:0}
+.editor-styles-wrapper .wp-block-heading{color:inherit}
+.editor-styles-wrapper .wp-block-buttons.actions{gap:12px}
+.editor-styles-wrapper .hsh-native-button .wp-block-button__link{padding:13px 23px;background:#d7b471;color:#201611;font-size:14px;border:1px solid #d7b471;border-radius:2px}
+.editor-styles-wrapper .hsh-native-button.is-style-outline .wp-block-button__link{background:transparent;color:#f5efe4}
+.editor-styles-wrapper .booking>.wp-block-buttons{justify-content:center}
+.editor-styles-wrapper .strip p{text-align:center;font-size:14px;margin:0}
+.editor-styles-wrapper .menu-bottom p,.editor-styles-wrapper .trust-highlights p,.editor-styles-wrapper .pills p{margin:0}
+.editor-styles-wrapper .visual .wp-block-image{margin:0;height:100%}
+.editor-styles-wrapper .visual:after{pointer-events:none}
+.editor-styles-wrapper .review-card .wp-block-quote{border:0;padding:0;margin-inline:0}
+.editor-styles-wrapper .hero .visual{z-index:0}
+.editor-styles-wrapper .hero .visual img{pointer-events:auto}
+/* The same header/footer styles apply within the Site Editor canvas. */
+.editor-styles-wrapper .hsh-header{position:relative;top:auto}
+.editor-styles-wrapper .hsh-brandname{margin:0;line-height:1.4}
+.editor-styles-wrapper .hsh-header .wp-block-navigation{color:#f7f1e8;font-size:14px}
+.editor-styles-wrapper .hsh-actions{flex-wrap:wrap}
+.editor-styles-wrapper .hsh-floating-contacts{position:relative!important;right:auto;bottom:auto;z-index:auto;align-items:flex-start;padding:24px}
+.editor-styles-wrapper .hsh-floating-contacts .hsh-phone-icon .wp-block-button__link{width:auto;padding:0 18px;border-radius:28px;font-size:14px}
