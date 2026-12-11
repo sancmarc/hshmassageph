@@ -1,5 +1,4 @@
 ---
 deployment:
   tasks:
-    - /bin/mkdir -p "$HOME/deployment-test/wp-content/themes"
-    - /bin/cp -R wp-content/themes/hsh-massage "$HOME/deployment-test/wp-content/themes/"
+    - /bin/cp -R wp-content/themes/hsh-massage "$HOME/public_html/wp-content/themes/"
